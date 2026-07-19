@@ -1,0 +1,8 @@
+
+# release signing (never commit)
+keystore.properties
+*.jks
+*.keystore
+
+# build logs
+build-log*.txt

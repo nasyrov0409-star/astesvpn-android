@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Google Play variant: strip permissions the store treats as sensitive and that this build
+  never exercises. The Play UI is the WebView cabinet (login + connect), so neither the
+  QR scanner (CAMERA) nor per-app routing (QUERY_ALL_PACKAGES) is reachable here, and both
+  would otherwise require a separate declaration and review.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" tools:node="remove" />
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" tools:node="remove" />
+
+</manifest>

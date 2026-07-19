@@ -64,3 +64,5 @@ V2rayNG/app/google-services.json
 # Ignore OS-specific files
 Thumbs.db
 .DS_Store
+# материалы витрины и внутренние заметки — не часть исходного кода
+play-assets/
