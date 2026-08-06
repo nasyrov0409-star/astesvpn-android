@@ -27,6 +27,13 @@
     ]
   },
   {
+    "remarks": "Proxy Google",
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:google"
+    ]
+  },
+  {
     "remarks": "Bypass Russia domains",
     "outboundTag": "direct",
     "domain": [
